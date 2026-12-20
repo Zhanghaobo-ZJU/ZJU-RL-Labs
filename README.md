@@ -1,4 +1,4 @@
-# ZJU-RL-Labs：强化学习实验课（CSE2200M）
+# ZJU-RL-Learning：强化学习实验课（CSE2200M）
 
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-CPU%20%2F%20CUDA-ee4c2c.svg)](https://pytorch.org/)
@@ -112,7 +112,7 @@ python check_env.py
 ## 仓库目录结构
 
 ```text
-ZJU-RL-Labs/
+ZJU-RL-Learning/
 ├── README.md                              # 本说明文档
 ├── requirements.txt                       # 极简依赖清单
 ├── check_env.py                           # 一键环境自检脚本
