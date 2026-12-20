@@ -21,14 +21,14 @@
 
 | 周次 | 实验 | 对应理论课主题（16 学时） | 核心算法与实验内容（16 学时） |
 | :---: | :---: | :--- | :--- |
-| **第1周** | [Lab01](labs/lab01_bandit) | 1. 强化学习简介 & 探索与利用 | 多臂老虎机：`ε-greedy`、`UCB`、`Thompson Sampling` |
-| **第2周** | [Lab02](labs/lab02_mdp_dp_td) | 2. 马尔可夫决策过程<br>3. 值函数估计 | 4×4 `FrozenLake`：价值迭代（VI）+ MC vs TD(0) 值估计 |
-| **第3周** | [Lab03](labs/lab03_sarsa_qlearning_dynaq) | 4. 无模型控制<br>5. 规划与学习 | 4×12 `CliffWalking`：SARSA、Q-Learning 与 Dyna-Q 规划加速 |
-| **第4周** | [Lab04](labs/lab04_dqn) | 6. 近似逼近方法<br>7. 深度强化学习价值方法 | `CartPole-v1`：DQN（经验回放 + 目标网络）与 Double DQN |
-| **第5周** | [Lab05](labs/lab05_ppo_mpc) | 8. 深度强化学习策略方法<br>9. 基于模型的深度强化学习 | `CartPole-v1` 极简 PPO-Clip + `Pendulum-v1` 打靶法 MPC |
-| **第6周** | [Lab06](labs/lab06_bc_cql) | 10. 模仿学习<br>11. 离线强化学习 | 静态数据集：行为克隆（BC）分布偏移 + 保守 Q 学习（CQL） |
-| **第7周** | [Lab07](labs/lab07_goal_her) | 12. 参数化行动空间<br>13. 目标导向的强化学习 | 极简 2D 稀疏奖励寻点：DQN + 事后经验回放（HER） |
-| **第8周** | [大作业](final_project) | 14. 多智能体强化学习 | **课程大作业统一答辩展示**（4+ 页 mini paper + 代码） |
+| **1** | [Lab01](labs/lab01_bandit) | 1. 强化学习简介 & 探索与利用 | 多臂老虎机：`ε-greedy`、`UCB`、`Thompson Sampling` |
+| **2** | [Lab02](labs/lab02_mdp_dp_td) | 2. 马尔可夫决策过程<br>3. 值函数估计 | 4×4 `FrozenLake`：价值迭代（VI）+ MC vs TD(0) 值估计 |
+| **3** | [Lab03](labs/lab03_sarsa_qlearning_dynaq) | 4. 无模型控制<br>5. 规划与学习 | 4×12 `CliffWalking`：SARSA、Q-Learning 与 Dyna-Q 规划加速 |
+| **4** | [Lab04](labs/lab04_dqn) | 6. 近似逼近方法<br>7. 深度强化学习价值方法 | `CartPole-v1`：DQN（经验回放 + 目标网络）与 Double DQN |
+| **5** | [Lab05](labs/lab05_ppo_mpc) | 8. 深度强化学习策略方法<br>9. 基于模型的深度强化学习 | `CartPole-v1` 极简 PPO-Clip + `Pendulum-v1` 打靶法 MPC |
+| **6** | [Lab06](labs/lab06_bc_cql) | 10. 模仿学习<br>11. 离线强化学习 | 静态数据集：行为克隆（BC）分布偏移 + 保守 Q 学习（CQL） |
+| **7** | [Lab07](labs/lab07_goal_her) | 12. 参数化行动空间<br>13. 目标导向的强化学习 | 极简 2D 稀疏奖励寻点：DQN + 事后经验回放（HER） |
+| **8** | [大作业](final_project) | 14. 多智能体强化学习 | **课程大作业统一答辩展示**（4+ 页 mini paper + 代码） |
 
 ---
 
