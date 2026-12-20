@@ -19,16 +19,66 @@
 
 ### 8 周理论与实验对照表
 
-| 周次 | 实验 | 对应理论课主题（16 学时） | 核心算法与实验内容（16 学时） |
-| :---: | :---: | :--- | :--- |
-| **1** | [Lab01](labs/lab01_bandit) | 1. 强化学习简介 & 探索与利用 | 多臂老虎机：`ε-greedy`、`UCB`、`Thompson Sampling` |
-| **2** | [Lab02](labs/lab02_mdp_dp_td) | 2. 马尔可夫决策过程<br>3. 值函数估计 | 4×4 `FrozenLake`：价值迭代（VI）+ MC vs TD(0) 值估计 |
-| **3** | [Lab03](labs/lab03_sarsa_qlearning_dynaq) | 4. 无模型控制<br>5. 规划与学习 | 4×12 `CliffWalking`：SARSA、Q-Learning 与 Dyna-Q 规划加速 |
-| **4** | [Lab04](labs/lab04_dqn) | 6. 近似逼近方法<br>7. 深度强化学习价值方法 | `CartPole-v1`：DQN（经验回放 + 目标网络）与 Double DQN |
-| **5** | [Lab05](labs/lab05_ppo_mpc) | 8. 深度强化学习策略方法<br>9. 基于模型的深度强化学习 | `CartPole-v1` 极简 PPO-Clip + `Pendulum-v1` 打靶法 MPC |
-| **6** | [Lab06](labs/lab06_bc_cql) | 10. 模仿学习<br>11. 离线强化学习 | 静态数据集：行为克隆（BC）分布偏移 + 保守 Q 学习（CQL） |
-| **7** | [Lab07](labs/lab07_goal_her) | 12. 参数化行动空间<br>13. 目标导向的强化学习 | 极简 2D 稀疏奖励寻点：DQN + 事后经验回放（HER） |
-| **8** | [大作业](final_project) | 14. 多智能体强化学习 | **课程大作业统一答辩展示**（4+ 页 mini paper + 代码） |
+<table>
+  <thead>
+    <tr>
+      <th width="65" nowrap align="center">周次</th>
+      <th width="85" nowrap align="center">实验</th>
+      <th width="245" align="left">对应理论课主题（16 学时）</th>
+      <th align="left">核心算法与实验内容（16 学时）</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td nowrap align="center"><strong>1</strong></td>
+      <td nowrap align="center"><a href="labs/lab01_bandit">Lab01</a></td>
+      <td>1. 强化学习简介 &amp; 探索与利用</td>
+      <td>多臂老虎机：<code>ε-greedy</code>、<code>UCB</code>、<code>Thompson Sampling</code></td>
+    </tr>
+    <tr>
+      <td nowrap align="center"><strong>2</strong></td>
+      <td nowrap align="center"><a href="labs/lab02_mdp_dp_td">Lab02</a></td>
+      <td>2. 马尔可夫决策过程<br>3. 值函数估计</td>
+      <td>4×4 <code>FrozenLake</code>：价值迭代（VI）+ MC vs TD(0) 值估计</td>
+    </tr>
+    <tr>
+      <td nowrap align="center"><strong>3</strong></td>
+      <td nowrap align="center"><a href="labs/lab03_sarsa_qlearning_dynaq">Lab03</a></td>
+      <td>4. 无模型控制<br>5. 规划与学习</td>
+      <td>4×12 <code>CliffWalking</code>：SARSA、Q-Learning 与 Dyna-Q 规划加速</td>
+    </tr>
+    <tr>
+      <td nowrap align="center"><strong>4</strong></td>
+      <td nowrap align="center"><a href="labs/lab04_dqn">Lab04</a></td>
+      <td>6. 近似逼近方法<br>7. 深度强化学习价值方法</td>
+      <td><code>CartPole-v1</code>：DQN（经验回放 + 目标网络）与 Double DQN</td>
+    </tr>
+    <tr>
+      <td nowrap align="center"><strong>5</strong></td>
+      <td nowrap align="center"><a href="labs/lab05_ppo_mpc">Lab05</a></td>
+      <td>8. 深度强化学习策略方法<br>9. 基于模型的深度强化学习</td>
+      <td><code>CartPole-v1</code> 极简 PPO-Clip + <code>Pendulum-v1</code> 打靶法 MPC</td>
+    </tr>
+    <tr>
+      <td nowrap align="center"><strong>6</strong></td>
+      <td nowrap align="center"><a href="labs/lab06_bc_cql">Lab06</a></td>
+      <td>10. 模仿学习<br>11. 离线强化学习</td>
+      <td>静态数据集：行为克隆（BC）分布偏移 + 保守 Q 学习（CQL）</td>
+    </tr>
+    <tr>
+      <td nowrap align="center"><strong>7</strong></td>
+      <td nowrap align="center"><a href="labs/lab07_goal_her">Lab07</a></td>
+      <td>12. 参数化行动空间<br>13. 目标导向的强化学习</td>
+      <td>极简 2D 稀疏奖励寻点：DQN + 事后经验回放（HER）</td>
+    </tr>
+    <tr>
+      <td nowrap align="center"><strong>8</strong></td>
+      <td nowrap align="center"><a href="final_project">大作业</a></td>
+      <td>14. 多智能体强化学习</td>
+      <td><strong>课程大作业统一答辩展示</strong>（4+ 页 mini paper + 代码）</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
