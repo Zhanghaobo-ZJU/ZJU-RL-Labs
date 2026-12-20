@@ -19,16 +19,16 @@
 
 ### 8 周理论与实验对照表
 
-| 周次 | 对应理论课主题 | 实验目录 | 核心算法 / 实验内容 | 预估 CPU 运行耗时 | 当堂提交结果 |
-| :---: | :--- | :--- | :--- | :---: | :--- |
-| **第 1 周** | 1-强化学习简介 & 探索与利用 | [`labs/lab01_bandit`](labs/lab01_bandit) | 多臂老虎机：`ε-greedy`、`UCB`、`Thompson Sampling` | < 2 秒 | `Lab01` Regret 对比曲线图 |
-| **第 2 周** | 2-马尔可夫决策过程<br>3-值函数估计 | [`labs/lab02_mdp_dp_td`](labs/lab02_mdp_dp_td) | 4×4 `FrozenLake`：价值迭代（VI）+ MC vs TD(0) 值估计 | < 2 秒 | `Lab02` 策略箭头图 + MC/TD 误差曲线 |
-| **第 3 周** | 4-无模型控制<br>5-规划与学习 | [`labs/lab03_sarsa_qlearning_dynaq`](labs/lab03_sarsa_qlearning_dynaq) | 4×12 `CliffWalking`：SARSA、Q-Learning 与 Dyna-Q 规划加速 | < 3 秒 | `Lab03` 路径对比图 + Dyna-Q 收敛曲线 |
-| **第 4 周** | 6-近似逼近方法<br>7-深度强化学习价值方法 | [`labs/lab04_dqn`](labs/lab04_dqn) | `CartPole-v1`：DQN（经验回放 + 目标网络）与 Double DQN | ~30 秒 | `Lab04` DQN vs Double DQN 回报与 Q 值图 |
-| **第 5 周** | 8-深度强化学习策略方法<br>9-基于模型的深度强化学习 | [`labs/lab05_ppo_mpc`](labs/lab05_ppo_mpc) | `CartPole-v1` 极简 PPO-Clip + `Pendulum-v1` 打靶法 MPC | ~35 秒 | `Lab05` PPO 曲线 + MPC 倒立摆控制图 |
-| **第 6 周** | 10-模仿学习<br>11-离线强化学习 | [`labs/lab06_bc_cql`](labs/lab06_bc_cql) | 静态数据集：行为克隆（BC）分布偏移 + 保守 Q 学习（CQL） | ~20 秒 | `Lab06` BC 数据量对比 + DQN vs CQL 图 |
-| **第 7 周** | 12-参数化行动空间<br>13-目标导向的强化学习 | [`labs/lab07_goal_her`](labs/lab07_goal_her) | 极简 2D 稀疏奖励寻点：DQN + 事后经验回放（HER） | ~30 秒 | `Lab07` 有无 HER 成功率对比 + 轨迹图 |
-| **第 8 周** | 14-多智能体强化学习 | [`final_project`](final_project) | **大作业答辩展示**（4+ 页 mini paper + 代码汇报） | — | Mini Paper + PPT 答辩 |
+| 周次 | 实验入口 | 对应理论课主题（16 学时） | 核心算法与实验内容（16 学时） | CPU 耗时 & 当堂提交 |
+| :---: | :---: | :--- | :--- | :--- |
+| **第 1 周** | [Lab 01](labs/lab01_bandit) | 1. 强化学习简介 & 探索与利用 | 多臂老虎机：`ε-greedy`、`UCB`、`Thompson Sampling` | < 2 秒 · Regret 曲线图 |
+| **第 2 周** | [Lab 02](labs/lab02_mdp_dp_td) | 2. 马尔可夫决策过程<br>3. 值函数估计 | 4×4 `FrozenLake`：价值迭代（VI）+ MC vs TD(0) 值估计 | < 2 秒 · 策略图 + 误差曲线 |
+| **第 3 周** | [Lab 03](labs/lab03_sarsa_qlearning_dynaq) | 4. 无模型控制<br>5. 规划与学习 | 4×12 `CliffWalking`：SARSA、Q-Learning 与 Dyna-Q 规划加速 | < 3 秒 · 路径图 + 收敛曲线 |
+| **第 4 周** | [Lab 04](labs/lab04_dqn) | 6. 近似逼近方法<br>7. 深度强化学习价值方法 | `CartPole-v1`：DQN（经验回放 + 目标网络）与 Double DQN | ~30 秒 · 回报与 Q 值图 |
+| **第 5 周** | [Lab 05](labs/lab05_ppo_mpc) | 8. 深度强化学习策略方法<br>9. 基于模型的深度强化学习 | `CartPole-v1` 极简 PPO-Clip + `Pendulum-v1` 打靶法 MPC | ~15 秒 · PPO + MPC 控制图 |
+| **第 6 周** | [Lab 06](labs/lab06_bc_cql) | 10. 模仿学习<br>11. 离线强化学习 | 静态数据集：行为克隆（BC）分布偏移 + 保守 Q 学习（CQL） | ~10 秒 · BC + CQL 对比图 |
+| **第 7 周** | [Lab 07](labs/lab07_goal_her) | 12. 参数化行动空间<br>13. 目标导向的强化学习 | 极简 2D 稀疏奖励寻点：DQN + 事后经验回放（HER） | ~10 秒 · 成功率 + 轨迹图 |
+| **第 8 周** | [大作业](final_project) | 14. 多智能体强化学习 | **课程大作业统一答辩展示**（4+ 页 mini paper + 代码） | — · Mini Paper + PPT |
 
 ---
 
